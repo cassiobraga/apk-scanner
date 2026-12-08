@@ -1,0 +1,11 @@
+workflows:
+  android-debug:
+    name: Gerar APK Debug
+    max_build_duration: 15
+    scripts:
+      - name: Compilar APK
+        script: |
+          chmod +x gradlew || true
+          ./gradlew assembleDebug || gradle assembleDebug
+    artifacts:
+      - app/build/outputs/**/*.apk
