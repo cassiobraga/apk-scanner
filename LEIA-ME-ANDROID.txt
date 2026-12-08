@@ -1,0 +1,16 @@
+TennoMarket Scanner - Projeto Android (Gerar APK)
+==================================================
+
+Este projeto empacota o scanner completo (com ponte Kotlin nativa direto para a API v2 da Warframe Market, icone oficial e assinatura fixa v1/v2/v3) pronto para virar um arquivo .apk instalavel no Android.
+
+OPCAO 1 - MAIS FACIL (SEM INSTALAR ANDROID STUDIO NO PC):
+1. Extraia este .zip em uma pasta.
+2. Crie um repositorio no GitHub (pode ser privado) e envie todos os arquivos desta pasta (incluindo a pasta oculta .github/workflows/build-apk.yml).
+3. No GitHub, abra a aba "Actions" -> clique no workflow "Build Android APK".
+4. Em cerca de 2 minutos ele compila e libera o download de "TennoMarketScanner-APK.zip".
+5. IMPORTANTE: Extraia o arquivo "TennoMarketScanner-APK.zip" para pegar o "TennoMarketScanner.apk" dentro dele!
+6. Se voce ja tinha uma versao antiga do app instalada no celular, desinstale a antiga primeiro antes de instalar esta v1.1 (assinada com chave fixa).
+
+OPCAO 2 - PELO ANDROID STUDIO OU PC WINDOWS:
+1. Abra esta pasta no Android Studio -> aguarde o Gradle sincronizar -> Build > Build Bundle(s) / APK(s) > Build APK(s).
+   OU, se voce tiver JDK 17 + Android SDK + Gradle instalados no PATH, execute gerar_apk.bat.
